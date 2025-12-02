@@ -1,0 +1,113 @@
+html {
+  background-color: $viewport-background-color;
+  box-sizing: border-box;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin-right: 0px !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  padding: 0px;
+  margin: 0px;
+  font-size: 18px;
+  color: $base-font-color; 
+  font-weight: normal;
+  font-family: $base-font-family;
+  line-height: $base-line-height;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Grids
+$gutter: 1.5rem;
+
+.container {
+    max-width: $container-max-width;
+    margin:0 auto;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    &.container-has-content {
+        padding-left: $gutter;
+        padding-right: $gutter;
+    }
+    &.container-two-col {
+        @include media(large-screen-up) {
+            display: flex;
+        }
+        .col {
+            flex:1 0 calc(100% - #{$gutter});
+            margin:0 0 $gutter $gutter;
+            @include media(large-screen-up) {
+                flex:1 0 calc(50% - #{$gutter});
+            }
+        }
+    }
+}
+
+
+// Responsive Media query Css Classes
+@media screen and (min-width: 360px) {
+  section {
+    padding: 60px 0px;
+  }
+}
+@media screen and (min-width: 480px) {
+  section {
+    padding: 70px 0px;
+  }
+}
+
+@media screen and (min-width: 981px) {
+  body {
+    padding-top: 97px;
+  }
+  body.home {
+    padding-top: 0px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  section {
+    padding: 80px 0px;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  section {
+    padding: 90px 0px;
+  }
+}
+
+@media screen and (min-width: 1366px) {
+  section {
+    padding: 100px 0px;
+  }
+}
+
+@media screen and (min-width: 1600px) {
+  section {
+    padding: 110px 0px;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  body {
+    padding-top: 92px;
+  }
+  body.home {
+    padding-top: 0px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  section {
+    padding: 60px 0px;
+  }
+}

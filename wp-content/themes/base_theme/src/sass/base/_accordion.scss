@@ -1,0 +1,70 @@
+// Accordion Panel
+.accordion-main {
+  padding: 0;
+  .accordion-item {
+      margin: 0px;
+      border-top: 2px solid $brand-alt;
+      .accordion-title {
+          width: 100%;
+          display: block;
+          position: relative;
+          color: $brand;
+          padding: 30px 45px 30px 0px;
+          transition: .3s ease;
+          cursor: pointer;
+          i {
+              float: right;
+              position: absolute;
+              right: 0px;
+              top: 32px;
+              font-size: 28px;
+              color: $brand;
+              margin-top: 4px;
+              -webkit-transition: all 0.3s ease-in-out;
+              -moz-transition: all 0.3s ease-in-out;
+              -ms-transition: all 0.3s ease-in-out;
+               -o-transition: all 0.3s ease-in-out;
+              transition: all 0.3s ease-in-out;
+          }
+          &:hover {
+            color: $brand !important;
+            i {
+              color: $brand;
+            }
+        }
+      }
+      &:first-child {
+        border-top: 0px solid $brand-alt;
+      }
+      .open-acc {
+          i {
+              -ms-transform: rotate(180deg);
+              -webkit-transform: rotate(180deg);
+              transform: rotate(180deg);
+          }
+      }
+      .inner {
+          overflow: hidden;
+          display: none;
+          padding: 0px 0px 30px 0px;
+      }
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .accordion-main {
+    .accordion-item {
+      .accordion-title {
+        padding: 20px 40px 20px 0px;
+        i {
+          top: 20px;
+          font-size: 24px;
+        }
+      }
+      .inner {
+        margin-bottom: 0px;
+        padding: 0px 0px 20px 0px;
+      }
+    }
+  }
+}

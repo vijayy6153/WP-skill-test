@@ -1,0 +1,120 @@
+// Individual Blog Page Css
+.copy-link {
+  &:before{
+      font-size: 18px;
+  }
+  font-size: 0;
+  width: 20px;
+  cursor: pointer;
+}
+
+.comments-area {
+  background-color: $light-gray;
+  padding: 25px;
+  .comment-list {
+    padding: 0px;
+    margin: 0px;
+    list-style-type: none;
+    li {
+      .comment-body {
+        background-color: $color-white;
+        padding: 25px;
+         margin-bottom: 20px;
+        .comment-meta {
+          .comment-author {
+            display: flex;
+            margin-bottom: 10px;
+            img {
+              margin-right: 15px;
+            }
+          }
+          .comment-metadata {
+            margin-bottom: 10px;
+            time {
+              font-style: italic;
+              font-size: 16px;
+            }
+          }
+        }
+        .reply {
+          .comment-reply-link {
+            font-size: 18px;
+            color: $brand-alt;
+            background-color: transparent;
+            font-family: $heading-font-family;
+            font-weight: bold;
+            line-height: 1;
+            padding: 0.75em 1.7em;
+            -webkit-font-smoothing: antialiased;
+            border-radius: 0;
+            border: 2px solid $brand-alt;
+            cursor: pointer;
+            display: inline-block;
+            text-decoration: none;
+            user-select: none;
+            vertical-align: middle;
+            white-space: nowrap;
+            &:hover,
+            &:focus {
+              background-color: $brand-alt;
+              outline: inherit;
+              outline-color: transparent;
+              color: $color-white;
+            }
+
+            &:disabled {
+              cursor: not-allowed;
+              opacity: 0.5;
+            }
+          }
+        }
+      }
+    }
+  }
+  form.comment-form {
+    p {
+      input[type="text"],
+      input[type="email"],
+      input[type="url"],
+      textarea {
+        border: 0px solid $light-gray;
+        text-align: left;
+        background-color: $color-white;
+        height: 55px;
+        color: $base-font-color;
+        font-weight: 400;
+        font-family: $base-font-family !important;
+        font-size: 18px !important;
+        border-radius: 0px !important;
+        padding: 0px 15px !important;
+        -webkit-box-shadow: none;
+        -moz-box-shadow: none;
+        box-shadow: none;
+      }
+      textarea {
+        height: 130px !important;
+      }
+    }
+    p.comment-form-cookies-consent {
+      display: flex;
+       margin-top: 20px;
+      input[type="checkbox"] {
+        margin-top: 5px;
+         margin-right: 10px;
+      }
+      label {
+        display: inline-block;
+      }
+    }
+    p.form-submit {
+      margin-top: 20px;
+    }
+  }
+}
+
+// Responsive Media Query Css
+@media screen and (min-width: 768px) {
+}
+
+@media screen and (max-width: 767px) {
+}

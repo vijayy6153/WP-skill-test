@@ -1,0 +1,9 @@
+@import "base/variables";
+@import "base/mixins";
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "base";

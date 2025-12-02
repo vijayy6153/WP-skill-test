@@ -1,0 +1,91 @@
+$mobile-screen: 480px;
+$medium-screen: 768px;
+$desktop: 960px;
+$desktop_hd: 1280px;
+$desktop_xhd: 1420px;
+
+@mixin media($point) {
+
+  @if $point == phone-landscape-up {
+     @media (min-width: 568px) { @content ; }
+  }
+  @else if $point == medium-screen-up {
+     @media (min-width: $medium-screen) { @content ; }
+  }
+  @else if $point == large-screen-up {
+     @media (min-width: $desktop) { @content ; }
+  }
+  @else if $point == desktop-hd {
+     @media (min-width: $desktop_hd) { @content ; }
+  }
+  @else if $point == desktop-xhd {
+     @media (min-width: $desktop_xhd) { @content ; }
+  }
+  @else if $point == mobileonly {
+     @media (max-width: $mobile-screen)  { @content ; }
+  }
+}
+
+@mixin nospace() {
+  margin:0;
+  padding:0;
+}
+
+@mixin clearfix() {
+  &:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+}
+
+$prefix-for-webkit:    true !default;
+$prefix-for-mozilla:   true !default;
+$prefix-for-microsoft: true !default;
+$prefix-for-opera:     true !default;
+$prefix-for-spec:      true !default;
+
+@mixin prefixer($property, $value, $prefixes) {
+  @each $prefix in $prefixes {
+    @if $prefix == webkit {
+      @if $prefix-for-webkit {
+        -webkit-#{$property}: $value;
+      }
+    } @else if $prefix == moz {
+      @if $prefix-for-mozilla {
+        -moz-#{$property}: $value;
+      }
+    } @else if $prefix == ms {
+      @if $prefix-for-microsoft {
+        -ms-#{$property}: $value;
+      }
+    } @else if $prefix == o {
+      @if $prefix-for-opera {
+        -o-#{$property}: $value;
+      }
+    } @else if $prefix == spec {
+      @if $prefix-for-spec {
+        #{$property}: $value;
+      }
+    } @else  {
+      @warn "Unrecognized prefix: #{$prefix}";
+    }
+  }
+}
+
+@mixin appearance($value) {
+  @include prefixer(appearance, $value, webkit moz ms o spec);
+}
+
+// px to em
+$em-base: 16px !default;
+@function em($pxval, $base: $em-base) {
+
+  @if not unitless($pxval) {
+    $pxval: $pxval / ($pxval * 0 + 1);
+  }
+  @if not unitless($base) {
+    $base: $base / ($base * 0 + 1);
+  }
+  @return ($pxval / $base) * 1em;
+}

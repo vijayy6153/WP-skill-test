@@ -1,0 +1,141 @@
+$icomoon-font-family: "the-barn" !default;
+$icomoon-font-path: "../fonts" !default;
+
+$icon-long-arrow-down: "\f175";
+$icon-play-circle-o: "\e900";
+$icon-close: "\e90e";
+$icon-chevron-down: "\e901";
+$icon-chevron-up: "\e902";
+$icon-long-arrow-right: "\e903";
+$icon-arrow-left: "\e904";
+$icon-arrow-right: "\e905";
+$icon-thumbs-up: "\e906";
+$icon-envelope-o: "\e907";
+$icon-envelope: "\e90c";
+$icon-pinterest-p: "\e908";
+$icon-pinterest: "\e90d";
+$icon-instagram: "\e909";
+$icon-twitter: "\e90a";
+$icon-facebook: "\e90b";
+$icon-facebook-f: "\e90b";
+$icon-download: "\e90f";
+
+
+
+@font-face {
+  font-family: '#{$icomoon-font-family}';
+  src:  url('#{$icomoon-font-path}/#{$icomoon-font-family}.eot?8j9rc');
+  src:  url('#{$icomoon-font-path}/#{$icomoon-font-family}.eot?8j9rc#iefix') format('embedded-opentype'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.ttf?8j9rc') format('truetype'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.woff?8j9rc') format('woff'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.svg?8j9rc##{$icomoon-font-family}') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: '#{$icomoon-font-family}' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-long-arrow-down {
+  &:before {
+    content: $icon-long-arrow-down;
+  }
+}
+.icon-play-circle-o {
+  &:before {
+    content: $icon-play-circle-o;
+  }
+}
+.icon-close {
+  &:before {
+    content: $icon-close;
+  }
+}
+.icon-chevron-down {
+  &:before {
+    content: $icon-chevron-down;
+  }
+}
+.icon-chevron-up {
+  &:before {
+    content: $icon-chevron-up;
+  }
+}
+.icon-long-arrow-right {
+  &:before {
+    content: $icon-long-arrow-right;
+  }
+}
+.icon-arrow-left {
+  &:before {
+    content: $icon-arrow-left;
+  }
+}
+.icon-arrow-right {
+  &:before {
+    content: $icon-arrow-right;
+  }
+}
+.icon-thumbs-up {
+  &:before {
+    content: $icon-thumbs-up;
+  }
+}
+.icon-envelope-o {
+  &:before {
+    content: $icon-envelope-o;
+  }
+}
+.icon-envelope {
+  &:before {
+    content: $icon-envelope;
+  }
+}
+.icon-pinterest-p {
+  &:before {
+    content: $icon-pinterest-p;
+  }
+}
+.icon-pinterest {
+  &:before {
+    content: $icon-pinterest;
+  }
+}
+.icon-instagram {
+  &:before {
+    content: $icon-instagram;
+  }
+}
+.icon-twitter {
+  &:before {
+    content: $icon-twitter;
+  }
+}
+.icon-facebook {
+  &:before {
+    content: $icon-facebook;
+  }
+}
+.icon-facebook-f {
+  &:before {
+    content: $icon-facebook-f;
+  }
+}
+.icon-download {
+  &:before {
+    content: $icon-download;
+  }
+}

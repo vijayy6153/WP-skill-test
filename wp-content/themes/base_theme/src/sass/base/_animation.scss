@@ -1,0 +1,78 @@
+// Animation KeyFrames Css Classes
+@-webkit-keyframes sk-circleBounceDelay {
+    0%, 80%, 100% {
+        -webkit-transform: scale(0);
+                transform: scale(0);
+    } 40% {
+        -webkit-transform: scale(1);
+                transform: scale(1);
+    }
+}
+  
+@keyframes sk-circleBounceDelay {
+    0%, 80%, 100% {
+        -webkit-transform: scale(0);
+                transform: scale(0);
+    } 40% {
+        -webkit-transform: scale(1);
+                transform: scale(1);
+    }
+}
+
+@keyframes slideInDown {
+	0% {
+		transform: translate3d(0px, -100%, 0px);
+		visibility: visible;
+	}
+	100% {
+		transform: translate3d(0px, 0px, 0px);
+	}
+  }
+  
+  // Animation Css
+@keyframes fadeIn {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+  /*-----Mobile line --*/ 
+@keyframes line1 {
+    0% {
+        stroke-dashoffset: 0;
+    }
+    50% {
+        stroke-dashoffset: 50px;
+    }
+    100% {
+        stroke-dashoffset: 50px;
+    }
+}
+@keyframes line2 {
+    0% {
+        stroke-dashoffset: 0;
+    }
+    25% {
+        stroke-dashoffset: 0;
+    }
+    75% {
+        stroke-dashoffset: 50px;
+    }
+    100% {
+        stroke-dashoffset: 50px;
+    }
+}
+@keyframes line3 {
+    0% {
+        stroke-dashoffset: 0;
+    }
+    50% {
+        stroke-dashoffset: 0;
+    }
+    100% {
+        stroke-dashoffset: 50px;
+    }
+}

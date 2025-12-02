@@ -1,0 +1,26 @@
+// Events Page CSS
+.events-information-section.events-information-item {
+    &:nth-child(even) {
+        background-color: $light-gray;
+    }
+}
+
+// Responsive Media Query Css
+@media screen and (min-width: 768px) {
+    .events-information-section.events-information-item {
+        &:nth-child(odd) {
+            .events-information-text {
+                order: 0;
+            }
+            .events-information-img {
+                order: 1;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .events-hero-header {
+        background-position: 67% top !important;
+    }
+}

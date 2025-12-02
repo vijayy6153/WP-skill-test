@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+html {
+  color: $base-font-color;
+  font-family: $base-font-family;
+  font-size: 100%;  
+  line-height: $base-line-height;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  font-family: $heading-font-family;
+  font-weight: $fw-bold;
+  line-height: $heading-line-height; 
+  margin: 0 auto 0.5em auto;
+  color: $brand;
+  a {
+    text-decoration: none;
+  }
+}
+
+$h1_base_font_size: 60;
+h1,
+.h1 {
+  font-size: 3em;
+  @include media(mobileonly) {
+    font-size: $h1_base_font_size * 0.70px;
+  }
+  @include media(medium-screen-up) {
+      font-size: $h1_base_font_size * 0.90px;
+  }
+  @include media(large-screen-up) {
+      font-size: $h1_base_font_size * 1px;
+  }
+}
+
+$h2_base_font_size: 50;
+h2,
+.h2 {
+  font-size: 2.5em;
+  @include media(mobileonly) {
+    font-size: $h2_base_font_size * 0.70px;
+  }
+  @include media(medium-screen-up) {
+      font-size: $h2_base_font_size * 0.90px;
+  }
+  @include media(large-screen-up) {
+      font-size: $h2_base_font_size * 1px;
+  }
+}
+
+$h3_base_font_size: 40;
+h3,
+.h3 {
+  font-size: 2.1em;
+  @include media(mobileonly) {
+    font-size: $h3_base_font_size * 0.70px;
+  }
+  @include media(medium-screen-up) {
+      font-size: $h3_base_font_size * 0.90px;
+  }
+  @include media(large-screen-up) {
+      font-size: $h3_base_font_size * 1px;
+  }
+}
+
+$h4_base_font_size: 32;
+h4,
+.h4 {
+  font-size: 1.8em;
+  @include media(mobileonly) {
+    font-size: $h4_base_font_size * 0.75px;
+  }
+  @include media(medium-screen-up) {
+    font-size: $h4_base_font_size * 0.90px;
+  }
+  @include media(large-screen-up) {
+      font-size: $h4_base_font_size * 1px;
+  }
+}
+
+$h5_base_font_size: 25;
+h5,
+.h5 {
+  font-size: 1.5em;
+  @include media(mobileonly) {
+    font-size: $h5_base_font_size * 0.80px;
+  }
+  @include media(medium-screen-up) {
+    font-size: $h5_base_font_size * 0.90px;
+  }
+  @include media(large-screen-up) {
+      font-size: $h5_base_font_size * 1px;
+  }
+}
+
+$h6_base_font_size: 20;
+h6,
+.h6 {
+  font-size: 1.2em;
+  @include media(mobileonly) {
+    font-size: $h6_base_font_size * 0.80px;
+  }
+  @include media(medium-screen-up) {
+    font-size: $h6_base_font_size * 0.90px;
+  }
+  @include media(large-screen-up) {
+      font-size: $h6_base_font_size * 1px;
+  }
+}
+
+p {
+  margin: 0 0 $small-spacing;
+  line-height: 1.7;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.small-text {
+  font-size: 14px;
+}
+
+.medium-text {
+  font-size: 16px;
+}
+
+.large-text {
+  font-size: 18px;
+}
+
+.base-font{
+  font-family: $base-font-family;
+}
+.heading-font{
+  font-family: $heading-font-family;
+}
+
+a {
+  color: $brand-alt;
+  text-decoration-skip-ink: auto;
+  transition: color $base-duration $base-timing;
+  &.none {
+    text-decoration: none;
+  }
+  &:hover {
+    color: rgba($color: $brand-alt, $alpha: 0.75);
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+hr {
+  border-bottom: $base-border;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  margin: $base-spacing 0;
+}

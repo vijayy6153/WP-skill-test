@@ -1,0 +1,41 @@
+// About Us Page Css
+
+// Responsive Media Query Css
+@media screen and (min-width: 768px) {
+  .meet-our-team-section {
+    .our-team-item {
+        margin-top: 70px;
+        &:nth-child(odd) {
+            .our-team-text {
+                order: 0;
+            }
+            .our-team-img {
+                order: 1;
+            }
+        }
+        &:first-child {
+            margin-top: 0px;
+        }
+    }
+  }
+}
+
+@media screen and (max-width: 767px) {
+    .about-hero-header {
+        background: url("../../../../uploads/2021/12/the_barn_about_hero_background_mobile.jpg") no-repeat;
+
+    }
+    .the-grounds-section {
+        .grounds-item {
+            &:nth-child(1) {
+                .grounds-text {
+                    order: 0;
+                }
+                .grounds-img {
+                    order: 1;
+                    padding-top: 50px;
+                }
+            }
+        }
+    }
+}

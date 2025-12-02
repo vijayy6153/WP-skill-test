@@ -1,0 +1,98 @@
+// Home Page Css
+.home-slider{
+    .video-player {
+        position: absolute;
+        top: 0;
+        bottom: 0px;
+        left: 0;
+        right: 0;
+        height: 100%;
+        width: 100%;
+        .video-source {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}
+
+.accomodation-events-section {
+    .accomodation-events-item {
+        margin-top: 70px;
+        .accomodation-events-img {
+             margin-top: 40px;
+        }
+        &:first-child {
+            margin-top: 0px;
+        }
+    }
+}
+
+.image-carousel-sec{
+    .image-slider{
+        .swiper-wrapper{
+            .swiper-slide{
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center center;
+            }
+        }
+        .swiper-arrow {
+            width: 60px;
+            img {
+                filter: brightness(0) invert(1);
+            }
+            &::after{ 
+                display: none;
+            }
+        }
+        .swiper-button-prev{
+            left: 25px;
+        }
+        .swiper-button-next{
+            right: 25px;
+        }
+    } 
+}
+
+.review-sec{
+    .container-xsm{
+        .review-content{
+            .star-icon{
+                font-size: 35px; 
+            }
+            .heading-font{
+                font-style: italic;
+            }
+        }
+    }
+}
+
+// Responsive Media Query Css
+@media screen and (min-width: 768px) {
+    .home-slider {
+        height: 88vh;
+    }
+    .accomodation-events-section {
+        .accomodation-events-item {
+            margin-top: 70px;
+            &:nth-child(odd) {
+                .accomodation-events-text {
+                    order: 1;
+                }
+                .accomodation-events-img {
+                    order: 0;
+                }
+            }
+            &:first-child {
+                margin-top: 0px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .home-slider {
+        height: 100vh;
+    }
+}
