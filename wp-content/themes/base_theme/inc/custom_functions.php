@@ -49,3 +49,19 @@ function cc_mime_types($mimes) {
   return $mimes;
 }
 add_filter('upload_mimes', 'cc_mime_types');
+
+function load_swiper_assets() {
+    wp_enqueue_style(
+        'swiper-css',
+        'https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css'
+    );
+
+    wp_enqueue_script(
+        'swiper-js',
+        'https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js',
+        [],
+        null,
+        true
+    );
+}
+add_action('wp_enqueue_scripts', 'load_swiper_assets');

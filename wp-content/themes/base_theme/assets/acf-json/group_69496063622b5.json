@@ -3,6 +3,27 @@
     "title": "Resources Page Fields",
     "fields": [
         {
+            "key": "field_6949685dd7a67",
+            "label": "Resources Title",
+            "name": "resources_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
             "key": "field_6949606507805",
             "label": "Resources List",
             "name": "resources_list",
@@ -54,5 +75,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1766418278
+    "modified": 1766418539
 }
